@@ -31,8 +31,8 @@ our own. Nothing about you is ever sent to us, because there is nowhere for it
 to be sent.</div>
 
 <h2>What is stored, and where</h2>
-<div class="card">A daily check-in is a date, a timestamp, how it was sent (tap
-or watch) and a random device identifier. That's all. It is written to a shared
+<div class="card">A daily check-in is a date, a timestamp, how it was sent (tap,
+watch, or — only if you turned on Quiet Signal — automatic) and a random device identifier. That's all. It is written to a shared
 area of <em>your own iCloud account</em> using Apple's own sharing, and it is
 readable only by the people you invited.<br><br>
 The random identifier is not a person: it carries no name, no email and no
@@ -40,7 +40,15 @@ account information. It exists so that two phones in the same household can
 agree on which record came first.</div>
 
 <h2>What is never collected</h2>
-<div class="card">No location. No microphone. No health or fitness data. No
+<div class="card"><strong>Quiet Signal (optional, off by default).</strong> If the person
+who checks in turns it on, Nestria asks Apple Health for read-only access to
+step count on that iPhone. It only checks whether any steps were recorded after
+their usual wake time; if so, and they haven't tapped yet, it saves an
+automatic check-in. Step counts, times and any other health data are never
+stored by Nestria, never written to iCloud and never shared with anyone — the
+only thing shared is the check-in itself. Turn it off any time in Nestria's
+Settings, and remove access in the Health app.</div>
+<div class="card">No location. No microphone. No health or fitness data leaves your iPhone. No
 contacts. No advertising identifier. No usage analytics of any kind.</div>
 
 <h2>Notifications</h2>
